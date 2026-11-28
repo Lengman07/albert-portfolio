@@ -71,7 +71,7 @@ export default function Home() {
 
           <a
             className="header-availability"
-            href="mailto:afagloalbert@gmail.com"
+            href="#contact"
           >
             <span className="availability-dot" />
             LET&apos;S CONNECT
@@ -319,18 +319,83 @@ export default function Home() {
       <section className="contact-section section-shell" id="contact">
         <div className="contact-grid" aria-hidden="true" />
         <span className="section-label">05 / CONTACT</span>
-        <p className="contact-kicker">HAVE AN INTERESTING PROBLEM?</p>
-        <h2>
-          Let&apos;s build
-          <br />
-          <span>something meaningful.</span>
-        </h2>
-        <a
-          className="contact-button"
-          href="mailto:afagloalbert@gmail.com"
-        >
-          Start a conversation <span aria-hidden="true">↗</span>
-        </a>
+        <div className="contact-content">
+          <div className="contact-copy">
+            <p className="contact-kicker">HAVE AN INTERESTING PROBLEM?</p>
+            <h2>
+              Let&apos;s build
+              <br />
+              <span>something meaningful.</span>
+            </h2>
+          </div>
+
+          <div className="contact-methods" aria-label="Contact and social profiles">
+            <a
+              className="contact-method"
+              href="https://www.linkedin.com/in/afagloalbertjnr/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="contact-method-label">PROFESSIONAL NETWORK</span>
+              <span className="contact-method-name">LinkedIn ↗</span>
+              <span className="contact-method-detail">Connect professionally</span>
+            </a>
+
+            <a
+              className="contact-method"
+              href="https://github.com/Lengman07"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="contact-method-label">CODE & PROJECTS</span>
+              <span className="contact-method-name">GitHub ↗</span>
+              <span className="contact-method-detail">Explore my work</span>
+            </a>
+
+            <a
+              className="contact-method"
+              href="https://www.instagram.com/afagloalbertjnr/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="contact-method-label">SOCIAL</span>
+              <span className="contact-method-name">Instagram ↗</span>
+              <span className="contact-method-detail">Follow along</span>
+            </a>
+
+            <a
+              className="contact-method"
+              href="https://wa.me/233592033195"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="contact-method-label">DIRECT MESSAGE</span>
+              <span className="contact-method-name">WhatsApp ↗</span>
+              <span className="contact-method-detail">+233 59 203 3195</span>
+            </a>
+
+            <a
+              className="contact-method"
+              href="tel:+233592033195"
+            >
+              <span className="contact-method-label">PHONE</span>
+              <span className="contact-method-name">Call me ↗</span>
+              <span className="contact-method-detail">+233 59 203 3195</span>
+            </a>
+
+            <a
+              className="contact-method contact-email"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=afagloalbert%40gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="contact-method-label">EMAIL</span>
+              <span className="contact-method-name">Send an email ↗</span>
+              <span className="contact-method-detail">afagloalbert@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
         <p className="contact-location">BASED IN GHANA · OPEN TO GLOBAL OPPORTUNITIES</p>
       </section>
 
@@ -338,10 +403,12 @@ export default function Home() {
         <a className="footer-brand" href="#home">AFAGLO ALBERT JNR<span>.</span></a>
         <p>Designed with intent. Built with curiosity.</p>
         <div className="footer-links">
-          <a href="https://github.com/Lengman07" target="_blank" rel="noreferrer">
+          <a href="https://github.com/Lengman07" target="_blank" rel="noopener noreferrer">
             GitHub ↗
           </a>
-          <a href="mailto:afagloalbert@gmail.com">Email ↗</a>
+          <a href="https://www.linkedin.com/in/afagloalbertjnr/" target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
           <a href="#home">Back to top ↑</a>
         </div>
         <span className="copyright">© 2026 AFAGLO ALBERT JNR</span>
